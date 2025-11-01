@@ -1,0 +1,84 @@
+
+header{
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+ul{
+    background-color: rgb(238, 255, 0);
+    position: fixed;
+    z-index: 999;
+    top: 0;
+    right: 0;
+    height: 100vh;
+    margin: 0;
+    list-style: none;
+    width: 30%;
+    text-align: right;
+    padding: 2rem;
+    transform: translatex(100%);
+    transition: transform 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    
+    li{
+        margin: 1em 0;
+    }
+    a{
+        color: black;
+        text-decoration: none;
+        font-size: 1.2rem;
+        font-weight: 800;
+    }
+}
+.open{
+    transform: translatex(0%);
+}
+main{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.profila-card-container{
+    width: 400px;
+    background-color: #ccc;
+    padding: 2rem;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.profila-card-container img{
+    width: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+h2{
+    font-size: 1.5rem;
+    background-color: rgba(48, 48, 255, 0.781);
+    padding: 0.5rem 0.7rem;
+    border-radius: 5px;
+    color: #fff;
+}
+p{
+    text-align: center;
+    line-height: 1.5;
+}
+.controls-buttons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+button{
+    background-color: red;
+    outline: none;
+    border: none;
+    padding: 0.3rem 0.5rem;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    color: #fff;
+}
+button:hover{
+    background-color: rgb(153, 1, 1);
+}
